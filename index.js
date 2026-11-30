@@ -1,2 +1,1 @@
-console.log("LMAO")
-console.log("sir your lecture is very great")
+console.log("LMAO lecture is very great")
