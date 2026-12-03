@@ -1,0 +1,12 @@
+repos:
+  - repo: local
+    hooks:
+      - id: commit-file-policy
+        name: Check commit files
+        entry: python scripts/check-commit-files.py
+        language: python
+        pass_filenames: false
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks
