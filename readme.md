@@ -2,4 +2,4 @@
 
 Repo is refreshed.
 
-We are leaning Cohort from [https://piyushgarg.dev/cohort](https://piyushgarg.dev/cohort)
+We are leaning Cohort from a new website known as hynts. It teaches DSA, System Design, Coding, Dev
